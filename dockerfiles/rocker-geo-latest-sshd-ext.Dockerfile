@@ -31,8 +31,8 @@ RUN apt-get -y update && apt-get -y install \
     dropbear \
     dialog \
     osmium-tool \
-    p7zip-full \
-    p7zip-rar \
+    7zip \
+    7zip-rar \
     python3 \
     python3-pip \
     ranger \
